@@ -1,0 +1,24 @@
+{
+  "folders": [
+    {
+      "name": "IELTS Study (Giho)",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "files.exclude": {
+      "**/.DS_Store": true,
+      "**/Thumbs.db": true
+    },
+    "editor.wordWrap": "on",
+    "editor.fontSize": 14,
+    "workbench.colorTheme": "Dark Modern",
+    "explorer.sortOrder": "default"
+  },
+  "extensions": {
+    "recommendations": [
+      "yzhang.markdown-all-in-one",
+      "DavidAnson.vscode-markdownlint"
+    ]
+  }
+}

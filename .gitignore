@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Office temp files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# macOS (just in case)
+.DS_Store
+
+# VS Code (personal settings)
+.vscode/
+
+# OS files
+*.tmp
+*.log
